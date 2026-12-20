@@ -1,0 +1,30 @@
+/* Tailwind CSS */
+@import "tailwindcss";
+
+/* Inter Font */
+@import "@fontsource/inter";
+@import "@fontsource/inter/400.css"; /*use for body, description, and secondary text*/
+@import "@fontsource/inter/500.css"; /*use for headlines(H1 - H4), navigtation links and button labels*/
+@import "@fontsource/inter/600.css"; /*use for emphasis within body text and specific label text*/
+@import "@fontsource/inter/700.css"; /*use for primary produc titles, prices, and high impact UI element*/
+@import "@fontsource/inter/900.css"; /*use for shopnest wordmark and specific brand level heading*/
+
+:root {
+  /* Background */
+  --primary: #3730a3;
+  --secondary: #f3f3f0;
+  --success: #16a34a;
+  --error: #dc2626;
+  --warning: #d97706;
+  --salered: #ef4444;
+
+  /* Text */
+  --primary-text: #111111;
+  --secondary-text: #f9f9f7;
+  --theme-text: #3730a3;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--primary-text);
+}
